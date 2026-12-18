@@ -12,8 +12,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     env:
-      HANDLE: "まっちmatchi_print"   # YouTubeの @ のあとの部分
-      CHANNEL_ID: "UCEKjgB9nlstnR2O_eaGLDaw"   # UCで始まるチャンネルID(空なら自動で調べる)
+      HANDLE: "gati_matchi"   # YouTubeの @ のあとの部分
+      CHANNEL_ID: ""   # UCで始まるチャンネルID(空なら自動で調べる)
     steps:
       - uses: actions/checkout@v4
 
